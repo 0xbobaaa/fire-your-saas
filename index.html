@@ -1,0 +1,238 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Fire your SaaS</title>
+<meta name="description" content="12 tools startups pay for, $2,379 a year. The free, open-source version of each, and one prompt that makes your AI agent set them up.">
+<meta property="og:type" content="website">
+<meta property="og:title" content="Fire your SaaS">
+<meta property="og:description" content="12 tools startups pay for, $2,379 a year. The free, open-source version of each, and one prompt that makes your AI agent set them up.">
+<meta property="og:url" content="https://0xbobaaa.github.io/fire-your-saas/">
+<meta property="og:image" content="https://0xbobaaa.github.io/fire-your-saas/og.png">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="twitter:site" content="@0xbobaaa">
+<meta name="twitter:title" content="Fire your SaaS">
+<meta name="twitter:description" content="12 tools startups pay for, $2,379 a year. The free, open-source version of each, and one prompt that makes your AI agent set them up.">
+<meta name="twitter:image" content="https://0xbobaaa.github.io/fire-your-saas/og.png">
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 100'%3E%3Ctext y='.9em' font-size='90'%3E%F0%9F%94%A5%3C/text%3E%3C/svg%3E">
+<style>
+:root{
+  --bg:#f6f3ee; --card:#fffdf9; --ink:#141210; --muted:#6b645b; --line:#e3ddd3;
+  --fire:#e5401f; --fire-soft:#fde6df; --ok:#147a4a; --ok-soft:#dff3e8; --chip:#efe9e0;
+}
+@media (prefers-color-scheme: dark){
+  :root{ --bg:#121110; --card:#1b1a18; --ink:#f3efe8; --muted:#a59d92; --line:#2e2b27;
+    --fire:#ff6a45; --fire-soft:#3a1d15; --ok:#4fd08f; --ok-soft:#14291e; --chip:#24221f; }
+}
+*{box-sizing:border-box}
+html{-webkit-text-size-adjust:100%}
+body{margin:0;background:var(--bg);color:var(--ink);font:16px/1.5 ui-sans-serif,system-ui,-apple-system,"Segoe UI",Roboto,Helvetica,Arial,sans-serif;padding-bottom:96px}
+a{color:inherit}
+.wrap{max-width:1040px;margin:0 auto;padding:0 16px}
+header.top{display:flex;justify-content:space-between;align-items:center;padding:18px 0;font-size:14px;color:var(--muted)}
+header.top b{color:var(--ink)}
+.follow{white-space:nowrap;border:1px solid var(--line);padding:6px 12px;border-radius:999px;text-decoration:none;color:var(--ink);background:var(--card)}
+.hero{padding:28px 0 8px}
+.hero h1{font-size:clamp(44px,9vw,96px);line-height:.95;letter-spacing:-.035em;margin:0 0 18px;font-weight:850}
+.hero h1 s{color:var(--fire);text-decoration-thickness:.08em}
+.hero p{font-size:clamp(18px,2.4vw,22px);max-width:720px;margin:0;color:var(--muted)}
+.hero p b{color:var(--ink)}
+.bill{display:flex;flex-wrap:wrap;gap:12px 28px;align-items:baseline;margin:28px 0 8px}
+.bill .big{font-size:clamp(34px,6vw,56px);font-weight:800;letter-spacing:-.03em;font-variant-numeric:tabular-nums}
+.bill .from{color:var(--fire);text-decoration:line-through;text-decoration-thickness:3px}
+.bill .to{color:var(--ok)}
+.bill small{display:block;font-size:13px;color:var(--muted);font-weight:500;letter-spacing:0}
+h2{font-size:13px;text-transform:uppercase;letter-spacing:.12em;color:var(--muted);margin:40px 0 12px;font-weight:700}
+.chips{display:grid;grid-template-columns:repeat(auto-fill,minmax(150px,1fr));gap:10px}
+.chip{display:flex;flex-direction:column;align-items:flex-start;gap:2px;text-align:left;border:1.5px solid var(--line);background:var(--card);border-radius:14px;padding:12px 14px;cursor:pointer;font:inherit;color:inherit;transition:border-color .15s,background .15s}
+.chip .n{font-weight:750;font-size:17px}
+.chip .w{font-size:12px;color:var(--muted)}
+.chip .p{font-size:14px;font-variant-numeric:tabular-nums;margin-top:4px}
+.chip[aria-pressed=true]{border-color:var(--fire);background:var(--fire-soft)}
+.chip[aria-pressed=true] .p{color:var(--fire);font-weight:700}
+.chip:focus-visible,.pick:focus-visible,.btn:focus-visible{outline:3px solid var(--fire);outline-offset:2px}
+.row{display:flex;gap:10px;flex-wrap:wrap;margin-top:12px}
+.link{background:none;border:0;padding:0;font:inherit;font-size:14px;color:var(--muted);text-decoration:underline;cursor:pointer}
+section.tool{margin-top:28px;border-top:1px solid var(--line);padding-top:20px}
+section.tool.off{opacity:.55}
+.th{display:flex;justify-content:space-between;gap:12px;flex-wrap:wrap;align-items:baseline;margin-bottom:12px}
+.th h3{margin:0;font-size:24px;letter-spacing:-.02em}
+.th h3 span{color:var(--muted);font-weight:500;font-size:16px;margin-left:6px}
+.th .cost{font-size:14px;color:var(--muted)}
+.th .cost b{color:var(--fire)}
+.grid{display:grid;grid-template-columns:repeat(auto-fill,minmax(230px,1fr));gap:10px}
+.alt{background:var(--card);border:1.5px solid var(--line);border-radius:14px;padding:14px;display:flex;flex-direction:column;gap:8px}
+.alt.on{border-color:var(--ok)}
+.alt .h{display:flex;justify-content:space-between;align-items:center;gap:8px}
+.alt .h a{font-weight:750;font-size:17px;text-decoration:none}
+.alt .h a:hover{text-decoration:underline}
+.alt p{margin:0;font-size:14px;color:var(--muted);flex:1}
+.meta{display:flex;flex-wrap:wrap;gap:6px;font-size:12px}
+.tag{background:var(--chip);border-radius:6px;padding:2px 7px;white-space:nowrap}
+.tag.mcp{background:var(--ok-soft);color:var(--ok);font-weight:650}
+.pick{border:1.5px solid var(--line);background:transparent;color:var(--ink);border-radius:999px;width:32px;height:32px;font-size:18px;line-height:1;cursor:pointer;flex:none}
+.alt.on .pick{background:var(--ok);border-color:var(--ok);color:#fff}
+.bar{position:fixed;left:0;right:0;bottom:0;background:var(--ink);color:var(--bg);z-index:5}
+.bar .wrap{display:flex;align-items:center;justify-content:space-between;gap:12px;padding-top:12px;padding-bottom:12px}
+.bar .t{font-size:14px;line-height:1.3}
+.bar .t b{font-size:16px}
+.btn{background:var(--fire);color:#fff;border:0;border-radius:999px;padding:12px 20px;font:inherit;font-weight:750;cursor:pointer;white-space:nowrap}
+.btn:disabled{opacity:.4;cursor:default}
+details{margin-top:14px;background:var(--card);border:1px solid var(--line);border-radius:14px;padding:12px 14px}
+details summary{cursor:pointer;font-weight:650}
+pre{white-space:pre-wrap;word-break:break-word;font:13px/1.5 ui-monospace,SFMono-Regular,Menlo,Consolas,monospace;margin:12px 0 0;color:var(--muted)}
+.how{display:grid;grid-template-columns:repeat(auto-fit,minmax(220px,1fr));gap:10px;margin-top:4px}
+.how div{background:var(--card);border:1px solid var(--line);border-radius:14px;padding:14px}
+.how b{display:block;font-size:28px;color:var(--fire);line-height:1}
+footer{margin-top:56px;padding:24px 0;border-top:1px solid var(--line);font-size:13px;color:var(--muted)}
+footer p{margin:0 0 8px}
+.toast{position:fixed;left:50%;bottom:84px;transform:translateX(-50%);background:var(--ok);color:#fff;padding:10px 16px;border-radius:999px;font-weight:650;opacity:0;transition:opacity .2s;pointer-events:none;z-index:6}
+.toast.show{opacity:1}
+@media (max-width:520px){.upd{display:none}.bar .t span{display:none}.th h3{font-size:21px}}
+</style>
+</head>
+<body>
+<div class="wrap">
+  <header class="top"><span><b>fire your saas</b><span class="upd"> · updated Dec 7, 2026</span></span><a class="follow" href="https://x.com/0xbobaaa" target="_blank" rel="noopener">@0xbobaaa on X</a></header>
+
+  <div class="hero">
+    <h1>Fire your <s>SaaS</s>.</h1>
+    <p><b>12 tools startups pay for. The free, open-source version of each.</b> Tick what you pay for, copy one prompt, and Claude Code, Grok Bot or any agent with a terminal sets it up on your own server.</p>
+    <div class="bill">
+      <div class="big from" id="from">$0</div>
+      <div class="big to">$0<small>in licence fees. You pay for your own server.</small></div>
+    </div>
+    <div style="font-size:13px;color:var(--muted)" id="fromNote"></div>
+  </div>
+
+  <h2>1 · What do you pay for?</h2>
+  <div class="chips" id="chips"></div>
+  <div class="row"><button class="link" id="all">select all</button><button class="link" id="none">clear</button></div>
+
+  <h2>2 · Pick the free version</h2>
+  <div class="how">
+    <div><b>1</b>Tick the tools you pay for above. The most-starred free version of each is picked for you.</div>
+    <div><b>2</b>Swap picks with the + buttons. Green "MCP" means its README says your AI agent can drive it.</div>
+    <div><b>3</b>Copy the prompt and paste it into your agent. It asks for your server and domain, then installs everything.</div>
+  </div>
+  <div id="tools"></div>
+
+  <details><summary>See the prompt</summary><pre id="promptPre"></pre></details>
+
+  <footer>
+    <p><b>How this list was made.</b> Prices come from each company's official pricing page, read on Dec 7, 2026: the cheapest paid plan for one user, billed yearly, unless the card says otherwise. Stars and last update come from the GitHub API on the same day.</p>
+    <p>"Free" means no licence fee to run it yourself. You still pay for a server (a small VPS is enough for most of these) and you maintain it. Some projects keep extra features in a paid cloud or enterprise edition. n8n is fair-code: free to self-host for your own business, not to resell.</p>
+    <p>Independent list. Not affiliated with any company or project named here. Names are trademarks of their owners. Made by <a href="https://x.com/0xbobaaa" target="_blank" rel="noopener">@0xbobaaa</a>.</p>
+  </footer>
+</div>
+
+<div class="bar"><div class="wrap">
+  <div class="t"><b id="cnt">0 picked</b><br><span id="sav">tick a tool above</span></div>
+  <button class="btn" id="copy" disabled>Copy prompt</button>
+</div></div>
+<div class="toast" id="toast">Prompt copied. Paste it into your agent.</div>
+
+<script>
+const DATA = {"asof": "2026-12-07", "tools": [{"name": "Zapier", "what": "Automations", "price": {"plan": "Professional", "year": 239.88, "note": "750 tasks a month", "url": "https://zapier.com/pricing"}, "alts": [{"repo": "n8n-io/n8n", "name": "n8n", "desc": "Visual workflow builder, 400+ integrations, AI nodes. Fair-code: free to self-host for your own business.", "stars": 213387, "pushed": "2026-12-07", "mcp": false}, {"repo": "huginn/huginn", "name": "Huginn", "desc": "Agents that watch sites and feeds and act for you.", "stars": 50732, "pushed": "2026-12-07", "mcp": false}, {"repo": "activepieces/activepieces", "name": "Activepieces", "desc": "Zapier-style automations, plus ~400 MCP servers your AI agents can use.", "stars": 25934, "pushed": "2026-12-07", "mcp": true}, {"repo": "node-red/node-red", "name": "Node-RED", "desc": "Low-code flows for webhooks, events and devices.", "stars": 23958, "pushed": "2026-12-07", "mcp": false}, {"repo": "windmill-labs/windmill", "name": "Windmill", "desc": "Code-first workflows and internal apps. Write steps in Python, TypeScript, Go or Bash.", "stars": 19011, "pushed": "2026-12-07", "mcp": true}]}, {"name": "HubSpot", "what": "CRM", "price": {"plan": "Sales Hub Starter", "year": 84, "note": "intro price for new customers", "url": "https://www.hubspot.com/pricing/sales"}, "alts": [{"repo": "twentyhq/twenty", "name": "Twenty", "desc": "Modern CRM: contacts, companies, pipelines. Built with AI in mind.", "stars": 61971, "pushed": "2026-12-07", "mcp": false}, {"repo": "krayin/laravel-crm", "name": "Krayin", "desc": "Leads, sales pipeline and contacts, on Laravel.", "stars": 24287, "pushed": "2026-12-07", "mcp": false}, {"repo": "espocrm/espocrm", "name": "EspoCRM", "desc": "Mature CRM: leads, deals, email, calendar.", "stars": 3703, "pushed": "2026-12-07", "mcp": false}]}, {"name": "Intercom", "what": "Support chat", "price": {"plan": "Essential", "year": 228, "note": "intro price, AI answers billed extra", "url": "https://www.intercom.com/pricing"}, "alts": [{"repo": "chatwoot/chatwoot", "name": "Chatwoot", "desc": "Live chat, email and social inbox in one desk. Built as an Intercom and Zendesk alternative.", "stars": 41133, "pushed": "2026-12-07", "mcp": false}, {"repo": "zammad/zammad", "name": "Zammad", "desc": "Helpdesk and ticketing across email, chat, phone and social.", "stars": 6181, "pushed": "2026-12-07", "mcp": false}]}, {"name": "Mailchimp", "what": "Email marketing", "price": {"plan": "Essentials", "year": 156, "note": "500 contacts, billed monthly", "url": "https://mailchimp.com/pricing/marketing/"}, "alts": [{"repo": "knadh/listmonk", "name": "listmonk", "desc": "Newsletters and mailing lists. One fast binary with a clean dashboard.", "stars": 24604, "pushed": "2026-12-06", "mcp": false}, {"repo": "mautic/mautic", "name": "Mautic", "desc": "Full marketing automation: campaigns, segments, landing pages.", "stars": 11182, "pushed": "2026-12-07", "mcp": false}, {"repo": "useplunk/plunk", "name": "Plunk", "desc": "Transactional email, campaigns and automations in one place.", "stars": 5653, "pushed": "2026-12-07", "mcp": false}, {"repo": "pentacent/keila", "name": "Keila", "desc": "Simple newsletter tool.", "stars": 2279, "pushed": "2026-12-07", "mcp": false}]}, {"name": "Calendly", "what": "Scheduling", "price": {"plan": "Standard", "year": 120, "note": "", "url": "https://calendly.com/pricing"}, "alts": [{"repo": "calcom/cal.diy", "name": "Cal.diy", "desc": "Community edition of Cal.com: booking pages and calendar sync. Its makers say it's for personal, non-production use.", "stars": 50642, "pushed": "2026-11-13", "mcp": false}, {"repo": "lukevella/rallly", "name": "Rallly", "desc": "Find a meeting time with a quick poll.", "stars": 5405, "pushed": "2026-12-07", "mcp": false}, {"repo": "alextselegidis/easyappointments", "name": "Easy!Appointments", "desc": "Self-hosted appointment booking with Google Calendar sync.", "stars": 4533, "pushed": "2026-12-07", "mcp": false}]}, {"name": "Notion", "what": "Docs and wiki", "price": {"plan": "Plus", "year": 120, "note": "", "url": "https://www.notion.com/pricing"}, "alts": [{"repo": "toeverything/AFFiNE", "name": "AFFiNE", "desc": "Docs, whiteboard and databases in one local-first workspace.", "stars": 82568, "pushed": "2026-12-07", "mcp": false}, {"repo": "AppFlowy-IO/AppFlowy", "name": "AppFlowy", "desc": "Notion-style docs, wikis and project boards with AI.", "stars": 80097, "pushed": "2026-12-07", "mcp": false}, {"repo": "outline/outline", "name": "Outline", "desc": "Fast team wiki. Markdown, realtime editing.", "stars": 41493, "pushed": "2026-12-07", "mcp": false}, {"repo": "docmost/docmost", "name": "Docmost", "desc": "Collaborative wiki and docs, a Notion and Confluence alternative.", "stars": 22589, "pushed": "2026-12-07", "mcp": true}]}, {"name": "Typeform", "what": "Forms and surveys", "price": {"plan": "Basic", "year": 336, "note": "100 responses a month", "url": "https://www.typeform.com/pricing"}, "alts": [{"repo": "formbricks/formbricks", "name": "Formbricks", "desc": "Link, website and in-app surveys.", "stars": 13344, "pushed": "2026-12-07", "mcp": false}, {"repo": "heyform/heyform", "name": "HeyForm", "desc": "Conversational forms, one question at a time.", "stars": 9102, "pushed": "2026-12-07", "mcp": false}, {"repo": "OpnForm/OpnForm", "name": "OpnForm", "desc": "Drag-and-drop form builder.", "stars": 4057, "pushed": "2026-12-07", "mcp": true}]}, {"name": "Airtable", "what": "Spreadsheet database", "price": {"plan": "Team", "year": 240, "note": "", "url": "https://www.airtable.com/pricing"}, "alts": [{"repo": "nocodb/nocodb", "name": "NocoDB", "desc": "Turns a Postgres or MySQL database into a smart spreadsheet.", "stars": 65692, "pushed": "2026-12-07", "mcp": false}, {"repo": "teableio/teable", "name": "Teable", "desc": "No-code spreadsheet that runs on Postgres.", "stars": 22069, "pushed": "2026-12-07", "mcp": false}, {"repo": "baserow/baserow", "name": "Baserow", "desc": "No-code databases, automations and apps.", "stars": 6450, "pushed": "2026-12-07", "mcp": true}]}, {"name": "DocuSign", "what": "E-signatures", "price": {"plan": "Personal", "year": 120, "note": "5 envelopes a month", "url": "https://www.docusign.com/products-and-pricing"}, "alts": [{"repo": "docusealco/docuseal", "name": "DocuSeal", "desc": "Create, fill and sign PDFs. Templates, API, embedding.", "stars": 19270, "pushed": "2026-12-07", "mcp": false}, {"repo": "documenso/documenso", "name": "Documenso", "desc": "Signing links, templates and an audit trail.", "stars": 16025, "pushed": "2026-12-07", "mcp": false}, {"repo": "OpenSignLabs/OpenSign", "name": "OpenSign", "desc": "E-signatures with templates and several signers.", "stars": 7396, "pushed": "2026-12-07", "mcp": false}]}, {"name": "Hotjar", "what": "Heatmaps and analytics", "price": {"plan": "Growth", "year": 468, "note": "now sold by Contentsquare", "url": "https://contentsquare.com/pricing/"}, "alts": [{"repo": "PostHog/posthog", "name": "PostHog", "desc": "Session replay, heatmaps, product analytics, feature flags and A/B tests.", "stars": 41410, "pushed": "2026-12-07", "mcp": true}, {"repo": "umami-software/umami", "name": "Umami", "desc": "Cookie-free web analytics.", "stars": 40648, "pushed": "2026-12-07", "mcp": false}, {"repo": "plausible/analytics", "name": "Plausible", "desc": "Lightweight, cookie-free Google Analytics alternative.", "stars": 30043, "pushed": "2026-12-07", "mcp": false}, {"repo": "openreplay/openreplay", "name": "OpenReplay", "desc": "Session replay and co-browsing you host yourself.", "stars": 13246, "pushed": "2026-12-07", "mcp": false}]}, {"name": "Slack", "what": "Team chat", "price": {"plan": "Pro", "year": 87, "note": "", "url": "https://slack.com/pricing"}, "alts": [{"repo": "RocketChat/Rocket.Chat", "name": "Rocket.Chat", "desc": "Team chat with voice and video.", "stars": 46626, "pushed": "2026-12-07", "mcp": false}, {"repo": "mattermost/mattermost", "name": "Mattermost", "desc": "Channels, threads and calls, on your own server.", "stars": 39818, "pushed": "2026-12-07", "mcp": false}, {"repo": "zulip/zulip", "name": "Zulip", "desc": "Team chat organised by topic threads.", "stars": 26386, "pushed": "2026-12-07", "mcp": false}]}, {"name": "Loom", "what": "Screen recording", "price": {"plan": "Business", "year": 180, "note": "", "url": "https://www.loom.com/pricing"}, "alts": [{"repo": "CapSoftware/Cap", "name": "Cap", "desc": "Record screen and camera, get a share link.", "stars": 26048, "pushed": "2026-12-07", "mcp": false}]}]};
+const fmt = n => "$" + Math.round(n).toLocaleString("en-US");
+const ago = d => { const days = Math.round((Date.parse(DATA.asof) - Date.parse(d)) / 864e5); return days <= 1 ? "updated today" : days < 30 ? "updated " + days + "d ago" : "updated " + Math.round(days/30) + "mo ago"; };
+const k = n => n >= 1000 ? (n/1000).toFixed(n >= 10000 ? 0 : 1) + "K" : String(n);
+const esc = s => String(s).replace(/[&<>"']/g, c => ({"&":"&amp;","<":"&lt;",">":"&gt;",'"':"&quot;","'":"&#39;"}[c]));
+
+const state = { on: new Set(), pick: {} };
+DATA.tools.forEach(t => state.pick[t.name] = new Set());
+
+const chips = document.getElementById("chips"), tools = document.getElementById("tools");
+DATA.tools.forEach(t => {
+  const b = document.createElement("button");
+  b.className = "chip"; b.setAttribute("aria-pressed", "false"); b.dataset.t = t.name;
+  b.innerHTML = `<span class="n">${esc(t.name)}</span><span class="w">${esc(t.what)}</span><span class="p">${t.price ? fmt(t.price.year) + " a year" : "&nbsp;"}</span>`;
+  b.onclick = () => toggleTool(t.name);
+  chips.appendChild(b);
+
+  const s = document.createElement("section");
+  s.className = "tool off"; s.id = "t-" + t.name;
+  const cost = t.price ? `<span class="cost"><b>${fmt(t.price.year)}/yr</b> · <a href="${esc(t.price.url)}" target="_blank" rel="noopener">${esc(t.price.plan)}</a>${t.price.note ? " · " + esc(t.price.note) : ""}</span>` : "";
+  s.innerHTML = `<div class="th"><h3>${esc(t.name)}<span>${esc(t.what)}</span></h3>${cost}</div><div class="grid"></div>`;
+  const g = s.querySelector(".grid");
+  t.alts.forEach(a => {
+    const c = document.createElement("div");
+    c.className = "alt"; c.dataset.repo = a.repo;
+    c.innerHTML = `<div class="h"><a href="https://github.com/${esc(a.repo)}" target="_blank" rel="noopener">${esc(a.name)}</a><button class="pick" aria-label="Pick ${esc(a.name)}" aria-pressed="false">+</button></div>
+      <p>${esc(a.desc)}</p>
+      <div class="meta"><span class="tag">★ ${k(a.stars)}</span><span class="tag">${ago(a.pushed)}</span>${a.mcp ? '<span class="tag mcp">MCP</span>' : ""}</div>`;
+    c.querySelector(".pick").onclick = () => togglePick(t.name, a.repo);
+    g.appendChild(c);
+  });
+  tools.appendChild(s);
+});
+
+function toggleTool(name, force){
+  const on = force ?? !state.on.has(name);
+  if (on) { state.on.add(name); if (!state.pick[name].size) state.pick[name].add(DATA.tools.find(t => t.name === name).alts[0].repo); }
+  else { state.on.delete(name); state.pick[name].clear(); }
+  render();
+}
+function togglePick(name, repo){
+  const p = state.pick[name];
+  p.has(repo) ? p.delete(repo) : p.add(repo);
+  if (p.size) state.on.add(name); else state.on.delete(name);
+  render();
+}
+function picked(){
+  const out = [];
+  DATA.tools.forEach(t => t.alts.forEach(a => { if (state.pick[t.name].has(a.repo)) out.push({ ...a, replaces: t.name, what: t.what }); }));
+  return out;
+}
+function prompt(){
+  const list = picked();
+  if (!list.length) return "Tick at least one tool above.";
+  return `You are my AI coding agent (Claude Code, Grok Bot, Codex or any agent with a terminal). Set up free, self-hosted replacements for the paid tools I use, on my own server.
+
+First ask me for: the server's IP and SSH user, the domain I want to use, and an email for HTTPS certificates. Don't start before I answer.
+
+Then, for each tool below:
+1. Read its official self-hosting docs in the repo (README, docs/, docker-compose example). Use the method the project recommends, Docker Compose where offered.
+2. Put it behind one reverse proxy (Caddy) with automatic HTTPS, on its own subdomain (e.g. crm.mydomain.com).
+3. Generate strong random secrets into a .env file per app. Never print secrets in chat, never commit them.
+4. Keep data in named volumes and set up a nightly backup of every volume and database to /backups, keeping 7 days.
+5. Check it really runs: open the URL, confirm the login page loads, and show me the logs if something fails.
+
+When everything is up, give me a table: tool, URL, what it replaces, how to create the first admin account, and how to update it later. Also tell me which features need the project's paid edition, if any.
+
+Tools to install:
+${list.map((a, i) => `${i + 1}. ${a.name} (https://github.com/${a.repo}), replaces ${a.replaces} (${a.what})${a.mcp ? ". It has an MCP server: once it runs, connect it to yourself so you can operate it for me" : ""}`).join("\n")}
+
+If two tools need the same port or database, sort it out yourself and tell me what you changed.`;
+}
+function render(){
+  document.querySelectorAll(".chip").forEach(b => b.setAttribute("aria-pressed", state.on.has(b.dataset.t)));
+  DATA.tools.forEach(t => {
+    const s = document.getElementById("t-" + t.name);
+    s.classList.toggle("off", !state.on.has(t.name));
+    s.querySelectorAll(".alt").forEach(c => { const on = state.pick[t.name].has(c.dataset.repo); c.classList.toggle("on", on); const b = c.querySelector(".pick"); b.textContent = on ? "✓" : "+"; b.setAttribute("aria-pressed", on); });
+  });
+  const sel = DATA.tools.filter(t => state.on.has(t.name) && t.price);
+  const total = sel.reduce((s, t) => s + t.price.year, 0);
+  const all = DATA.tools.reduce((s, t) => s + (t.price ? t.price.year : 0), 0);
+  document.getElementById("from").textContent = fmt(state.on.size ? total : all);
+  document.getElementById("fromNote").textContent = state.on.size ? `What you pay now for the ${state.on.size} tool${state.on.size > 1 ? "s" : ""} you ticked, a year, one seat.` : `All ${DATA.tools.length} tools, cheapest paid plan, one seat, a year.`;
+  const n = picked().length;
+  document.getElementById("cnt").textContent = n + " picked";
+  document.getElementById("sav").textContent = state.on.size ? fmt(total) + " a year → $0 in licences" : "tick a tool above";
+  document.getElementById("copy").disabled = !n;
+  document.getElementById("promptPre").textContent = prompt();
+}
+document.getElementById("all").onclick = () => { DATA.tools.forEach(t => toggleTool(t.name, true)); };
+document.getElementById("none").onclick = () => { DATA.tools.forEach(t => toggleTool(t.name, false)); };
+document.getElementById("copy").onclick = async () => {
+  const txt = prompt();
+  try { await navigator.clipboard.writeText(txt); }
+  catch (e) { const ta = document.createElement("textarea"); ta.value = txt; document.body.appendChild(ta); ta.select(); document.execCommand("copy"); ta.remove(); }
+  const t = document.getElementById("toast"); t.classList.add("show"); setTimeout(() => t.classList.remove("show"), 1800);
+};
+render();
+</script>
+</body>
+</html>
